@@ -1,0 +1,330 @@
+{
+  "PlaceHolders": {
+    "Login_Screen_P1": "Enter your email address",
+    "Login_Screen_P2": "Enter password",
+    "Forgot_Password_Screen_P1": "Enter your email address",
+    "Registration_Screen_Rest_Password_Screen": "Enter Password",
+    "Registration_Screen_P1": "Enter your name",
+    "Registration_Screen_P2": "Enter your email address",
+    "Registration_Screen_P3": "Enter password",
+    "Home_Screen": "Search",
+    "Search_Propert_Screen": "Search",
+    "Filter_BottomSheet_Price_Range_Section": "$ 0.00",
+    "Chat_With_Agent_Screen": "Write a message.....",
+    "Change_Password_BottomSheet_Dialog": "••••••••••",
+    "Update_Email_Dailog": "Enter email address"
+  },
+  "Navigation": {
+    "Bottom_Tab": {
+      "Tab_1": "Home",
+      "Tab_2": "Wishlist",
+      "Tab_3": "Chats",
+      "Tab_4": "Chats"
+    }
+  },
+  "BottomSheet": {
+    "Filter_BottomSheet": {
+      "Heading_1": "Filters",
+      "Section_1_Title": "Property Type",
+      "Section_1_Option_1": "Buy",
+      "Section_1_Option_2": "Rent",
+      "Section_1_Option_3": "Lease",
+      "Section_2_Title": "Price Range",
+      "Section_2_Label_1": "From",
+      "Section_2_Label_2": "To",
+      "Section_2_PlaceHolder_1": "$ 0.00",
+      "Section_2_PlaceHolder_2": "$ 0.00",
+      "Section_3_Title": "Property Category",
+      "Section_3_Option_1": "Villa",
+      "Section_3_Option_2": "Studio",
+      "Section_3_Option_3": "Flat",
+      "Section_3_Option_4": "Commercial",
+      "Section_3_Option_5": "Apartment",
+      "Button_Text_1": "Clear all",
+      "Button_Text_2": "Show results"
+    },
+    "Change_Password_Dialog": {
+      "Header_Text": "Change Password",
+      "Lable_1": "Current Password",
+      "Lable_2": "New Password",
+      "Label_3": "Confirm Password",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Update"
+    },
+    "Update_Email_Dailog": {
+      "Header_Text": "Update Email",
+      "Lable": "New Email Address",
+      "PlaceHolder": "Enter email address",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Continue"
+    },
+    "Upload_Document_Dailog": {
+      "Header_Text": "Become an agent",
+      "Title": "Upload License/Relevant Document",
+      "Lable_1": "Upload a document",
+      "Lable_2": "Optional",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Update"
+    },
+    "Language_Dailog": {
+      "Header_Text": "Language",
+      "Title": "Select suitable language",
+      "Option_Text_1": "English",
+      "Option_Text_2": "Arabic",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Continue"
+    }
+  },
+  "Popup_Modals": {
+    "Clear_Notification_Message_Dialog": {
+      "Title": "Clear all notifications",
+      "Message": "Are you sure you want to clear all notifications?",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Clear all"
+    },
+    "Upload_Picture_Dialog": {
+      "Header_Text": "Upload Picture",
+      "Text1": "Camera",
+      "Text2": "Gallery"
+    },
+    "Password_Update_Dialog": {
+      "Title": "Password Updated!",
+      "Message": "Your password has been updated successfully.",
+      "Button_Text": "Okay"
+    },
+    "Email_Update_Dialog": {
+      "Title": "Email Updated!",
+      "Message": "Your email address has been updated successfully. You will now receive mails on this address.",
+      "Button_Text": "Okay"
+    },
+    "Delete_Account_Dialog": {
+      "Title": "Delete Account",
+      "Message": "Are you sure you want to delete your account?",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Delete"
+    },
+    "Document_Upload_Dialog": {
+      "Title": "Document successfully uploaded!",
+      "Message": "Your document has been successfully uploaded. You will be notified once it is verified by our team. ",
+      "Button_Text": "Okay"
+    },
+    "Document_Failed_Dailog": {
+      "Title": "Failed to upload document!",
+      "Message": "An error occured while uploading the document. Retry uploading your document after sometime.",
+      "Button_Text": "Retry"
+    },
+    "Document_Pending_Dailog": {
+      "Title": "Document verification pending!",
+      "Message": "Your document is under verification process. You will be notified on verification is done.",
+      "Button_Text": "Okay"
+    },
+    "Issue_Raised_Dailog": {
+      "Title": "Issue raised successfully!",
+      "Message": "Your issue has been logged successfully. Our support team will review it soon.",
+      "Button_Text": "Okay"
+    },
+    "Logout_Dialog": {
+      "Title": "Logout",
+      "Message": "Are you sure you want to logout from this account?",
+      "Button_Text_1": "Cancel",
+      "Button_Text_2": "Logout"
+    }
+  },
+  "Screens": {
+    "OnBoarding_Screen": {
+      "Heading_1": "Search Smart, Choose",
+      "Heading_2": "Better, Live Happy!",
+      "Heading_3": "From shortlist to site visit everything in one place.",
+      "Button_Text_1": "Login",
+      "Button_Text_2": "Sign Up"
+    },
+    "Login_Screen": {
+      "Heading_1": "Welcome to Beitak",
+      "Heading_2": "Login to continue!",
+      "Lable_1": "Email",
+      "Lable_2": "Password",
+      "PlaceHolder_1": "Enter your email address",
+      "PlaceHolder_2": "Enter password",
+      "Text_1": "Forgot password?",
+      "Button_Text_1": "Login",
+      "Button_Text_2": "Create a new account"
+    },
+    "Forgot_Password_Screen": {
+      "Heading_1": "Forgot Password",
+      "Lable_1": "Registered Email",
+      "PlaceHolder": "Enter your email address",
+      "Button_Text_1": "Continue"
+    },
+    "Reset_Password_Screen": {
+      "Heading_1": "Reset Password",
+      "Lable_1": "New Password",
+      "Lable_2": "Confirm Password",
+      "PlaceHolder": "Enter Password",
+      "Button_Text_1": "Reset"
+    },
+    "Registration_Screen": {
+      "Heading_1": "Welcome to Beitak",
+      "Heading_2": "Register to explore!",
+      "Lable_1": "Full Name",
+      "Lable_2": "Email",
+      "Lable_3": "Create Password",
+      "Lable_4": "Confirm Password",
+      "PlaceHolder_1": "Enter your name",
+      "PlaceHolder_2": "Enter your email address",
+      "PlaceHolder_3": "Enter password",
+      "Radio_Button_Lable_1": "Buyer",
+      "Radio_Button_Lable_2": "Agent",
+      "Button_Text_1": "Register",
+      "Button_Text_2": "Already have an account? Login"
+    },
+    "Otp_Verification_Screen": {
+      "Heading_1": "OTP Verification",
+      "Text": "Resend",
+      "Button_Text": "Continue"
+    },
+    "Home_Screen": {
+      "Heading_1": "Discover",
+      "Heading_2": "Your New House",
+      "PlaceHolder": "Search",
+      "Categories_Option_1": "Rental House",
+      "Categories_Option_2": "Apartment",
+      "Categories_Option_3": "Houses",
+      "Categories_Option_4": "Rooms",
+      "title": "Nearby Rental House’s",
+      "Render_Item_Title": "Georgie House",
+      "Render_Item_Description": "Lorem, ipsum dolo....."
+    },
+    "Search_Propert_Screen": {
+      "Heading_1": "Search Property",
+      "PlaceHolder": "Search",
+      "title_1": "Recently Viewed",
+      "title_2": "Suggested",
+      "Render_Item_Title": "Georgie House",
+      "Render_Item_Description": "Lorem, ipsum dolo....."
+    },
+    "Search_Result_Property_Screen": {
+      "PlaceHolder": "North Avenue",
+      "Label": "Results",
+      "Drop_Down_Button_Text": "Sort by",
+      "Render_Item_Title": "Georgie House",
+      "Render_Item_Address": "8509 D Block, Kreiger Lon...",
+      "Render_Item_Button": "Chat with Agent"
+    },
+    "Property_Details_Screen": {
+      "Header_Text": "Details",
+      "Badge_Label": "Agent: Kevin Mark",
+      "Property_Type_Label": "Rental",
+      "Heading_1": "Georgie House",
+      "Location_Text": "8509 D Block, Kreiger Lon...",
+      "Button_Txt_1": "Get directions",
+      "Section_1_Title": "Property Description",
+      "Section_1_Text": "Lorem ipsum dolor sit amet consectetur. Nunc vitae dreu eollupscm et agerios quique euismod",
+      "Section_1_Link": "view more",
+      "Section_2_Title": "Amenities",
+      "Section_2_View_All": "See all",
+      "Text_1": "Price",
+      "Button_Text": "Chat with Agent"
+    },
+    "Gallery_Screen": {
+      "Heading": "Photo Gallery"
+    },
+    "Amenities_Screen": {
+      "Header_Text": "Amenities",
+      "Heading_1": "Inside Apartment",
+      "Heading_2": "Other"
+    },
+    "Map_Screen": {
+      "Header_Text": "Directions",
+      "Button_Text": "Chat with Agent",
+      "PlaceHolder": "Search"
+    },
+    "WishList_Screen": {
+      "Header_Text": "Wishlist"
+    },
+    "Chat_Screen": {
+      "Header_Text": "Chats"
+    },
+    "Chat_With_Agent_Screen": {
+      "Header_Text": "Chats",
+      "Button_Text": "View details",
+      "PlaceHolder": "Write a message....."
+    },
+    "Notification_Screen": {
+      "Header_Text": "Notifications",
+      "Header_Right_Text": "Clear all",
+      "Title": "No notifications yet",
+      "Message": "Lorem ipsum dolor sit amet consectetur. Lobortis accumsan urna donec sed libero."
+    },
+    "Profile_Screen": {
+      "Header_Text": "Profile",
+      "Text_1": "Mark Brooklyn",
+      "Button_Text": "Edit Profile",
+      "Text_2": "Become an agent",
+      "Text_3": "Start your journey as an agent.",
+      "Option_Text_1": "Language",
+      "Option_Text_2": "Help Center",
+      "Option_Text_3": "Terms & Conditions",
+      "Option_Text_4": "Privacy Policy",
+      "Option_Text_5": "About Us",
+      "Option_Text_6": "Log Out"
+    },
+    "Edit_Profile_Screen": {
+      "Header_Text": "Edit Profile",
+      "Section_1": "Profile Details",
+      "Label_1": "Full Name",
+      "PlaceHolder_1": "Mark Brooklyn",
+      "Label_2": "Email",
+      "PlaceHolder_2": "mark_D_brooklynemail@email.com",
+      "Button_Text_1": "Update",
+      "Label_3": "Password",
+      "Button_Text_2": "Change",
+      "Section_2": "Other",
+      "Section_2_Option_Text": "Delete Account"
+    },
+    "Help_Center_Screen": {
+      "Header_Text": "Help Center",
+      "Section_Text": "Raised Issue",
+      "Lable": "See all"
+    },
+    "Raise_Issue_Screen": {
+      "Header_Text": "Raise Issue",
+      "Title": "Select suitable reason to raise issue:",
+      "Label_1": "Upload a document",
+      "Label_2": "Optional",
+      "Button_Text_1": "Submit"
+    },
+    "Raised_Issue_Screen": {
+      "Header_Title": "Raised Issues",
+      "Lable_1": "Ticket ID",
+      "Lable_2": "Ticket raised on",
+      "Lable_3": "Ticket status",
+      "Lable_4": "Admin comment"
+    },
+    "Issue_Details_Screen": {
+      "Header_Text": "Issue Details",
+      "Lable_1": "Subject",
+      "Lable_2": "Status",
+      "Lable_3": "Ticket ID",
+      "Lable_4": "Raised On",
+      "Lable_5": "Raised At",
+      "Lable_6": "Uploaded Document",
+      "Lable_7": "Ticket Description",
+      "Lable_8": "Admin Comment"
+    },
+    "Term_And_Conditions_Screen": {
+      "Header_Text": "Terms & Conditions"
+    },
+    "Privacy_Policy_Screen": {
+      "Header_Text": "Privacy Policy"
+    },
+    "About_Us_Screen": {
+      "Header_Text": "About Us"
+    },
+    "Plumbing_Screen": {
+      "Header_Text": "Plumbing"
+    },
+    "Services_Screen": {
+      "Header_Text": "Services"
+    }
+  }
+}
